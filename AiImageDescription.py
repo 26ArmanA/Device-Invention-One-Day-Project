@@ -25,7 +25,7 @@ model = YOLO("yolo11n-pose.onnx", task='pose')
 led   = LED(18)
 
 # Replace with your actual Groq API key (or set env var GROQ_API_KEY)
-groq_client = Groq(api_key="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")
+groq_client = Groq(api_key="ENTER HERE")
 
 picam2 = Picamera2()
 picam2.configure(picam2.create_preview_configuration(main={"size": (640, 640)}))
